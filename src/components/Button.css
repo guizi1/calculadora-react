@@ -1,64 +1,58 @@
 .btn {
   padding: 20px;
-  font-size: 1.5rem;
+  font-size: 2rem;
   border: none;
-  border-radius: 10px;
+  border-radius: 50px;
   cursor: pointer;
-  transition: all 0.2s;
-  font-weight: bold;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: all 0.1s;
+  font-weight: 400;
 }
 
 .btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  filter: brightness(1.2);
 }
 
 .btn:active {
-  transform: translateY(0px);
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  opacity: 0.7;
 }
 
 .btn-number {
-  background-color: #2d2d44;
+  background-color: #333333;
   color: #ffffff;
 }
 
 .btn-number:hover {
-  background-color: #3d3d5c;
+  background-color: #4c4c4c;
 }
 
 .btn-operator {
-  background-color: #ff6b6b;
-  color: white;
+  background-color: #ff9f0a;
+  color: #ffffff;
 }
 
 .btn-operator:hover {
-  background-color: #ff5252;
+  background-color: #ffb340;
 }
 
 .btn-operator.active {
   background-color: #ffffff;
-  color: #ff6b6b;
-  box-shadow: inset 0 3px 5px rgba(0,0,0,0.2);
-  transform: translateY(2px);
+  color: #ff9f0a;
 }
 
 .btn-function {
-  background-color: #4a4a6a;
-  color: #ffffff;
+  background-color: #a5a5a5;
+  color: #000000;
 }
 
 .btn-function:hover {
-  background-color: #5a5a7a;
+  background-color: #d4d4d2;
 }
 
 .btn-equals {
-  background-color: #00d4ff;
-  color: #1a1a2e;
-  font-size: 1.8rem;
+  background-color: #ff9f0a;
+  color: #ffffff;
 }
 
 .btn-equals:hover {
-  background-color: #00b8e6;
+  background-color: #ffb340;
 }

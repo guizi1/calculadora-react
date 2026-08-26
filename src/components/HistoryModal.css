@@ -1,28 +1,26 @@
-/* Estilo principal do overlay escuro (fundo do modal) */
 .modal-overlay {
-  position: fixed; /* Fica fixo na tela toda */
+  position: fixed;
   top: 0;
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-color: rgba(0, 0, 0, 0.7); /* Preto com 70% de opacidade */
+  background-color: rgba(0, 0, 0, 0.7);
   display: flex;
-  justify-content: center; /* Centraliza a caixa no meio */
+  justify-content: center;
   align-items: center;
-  z-index: 1000; /* Fica acima de tudo na página */
+  z-index: 1000;
 }
 
-/* A caixa branca/escura do modal onde a lista fica */
 .modal-content {
-  background-color: #2d2d44;
+  background-color: #1c1c1e;
   padding: 20px;
-  border-radius: 12px;
+  border-radius: 20px;
   width: 320px;
   max-width: 90%;
   max-height: 80vh;
   display: flex;
   flex-direction: column;
-  box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
   color: white;
 }
 
@@ -30,47 +28,47 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid #4a4a6a;
-  padding-bottom: 10px;
+  border-bottom: 1px solid #333333;
+  padding-bottom: 15px;
   margin-bottom: 15px;
 }
 
 .modal-header h2 {
   margin: 0;
   font-size: 1.2rem;
+  font-weight: 500;
 }
 
-/* Botão de fechar (o X) */
 .close-button {
   background: none;
   border: none;
-  color: #ff6b6b;
+  color: #a5a5a5;
   font-size: 1.5rem;
   font-weight: bold;
   cursor: pointer;
+  transition: color 0.2s;
 }
 
 .close-button:hover {
-  color: #ff5252;
+  color: #ffffff;
 }
 
-/* A lista que permite rolar (scroll) caso tenha muitas contas */
 .history-list {
-  list-style: none; /* Tira as bolinhas da lista */
+  list-style: none;
   padding: 0;
   margin: 0;
-  overflow-y: auto; /* Adiciona barra de rolagem se precisar */
+  overflow-y: auto;
   flex-grow: 1;
 }
 
 .history-item {
-  background-color: #1a1a2e;
-  padding: 10px;
-  border-radius: 6px;
+  background-color: #000000;
+  padding: 12px 15px;
+  border-radius: 12px;
   margin-bottom: 8px;
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   text-align: right;
-  border-left: 4px solid #00d4ff; /* Detalhe colorido na esquerda */
+  font-weight: 300;
 }
 
 .empty-history {

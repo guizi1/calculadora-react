@@ -114,7 +114,7 @@ function Calculator({ nome }) {
   return (
     <div className="calculator">
       <button className="history-button" onClick={() => setIsHistoryOpen(true)}>
-        Ver Histórico 🕒
+        Ver Histórico
       </button>
 
       <Display value={display} />
