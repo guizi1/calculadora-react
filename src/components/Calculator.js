@@ -4,7 +4,7 @@ import Button from './Button';
 import HistoryModal from './HistoryModal';
 import './Calculator.css';
 
-function Calculator() {
+function Calculator({ nome }) {
   const [display, setDisplay] = useState('0');
   const [previousValue, setPreviousValue] = useState(null);
   const [operation, setOperation] = useState(null);
@@ -44,7 +44,7 @@ function Calculator() {
       const result = calculate(previousValue, currentValue, operation);
       setDisplay(String(result));
       
-      const calculationText = `${previousValue} ${operation} ${currentValue} = ${result}`;
+      const calculationText = `${nome}: ${previousValue} ${operation} ${currentValue} = ${result}`;
       setHistory([calculationText, ...history]);
 
       setPreviousValue(result);
@@ -77,7 +77,7 @@ function Calculator() {
       const result = calculate(previousValue, currentValue, operation);
       setDisplay(String(result));
       
-      const calculationText = `${previousValue} ${operation} ${currentValue} = ${result}`;
+      const calculationText = `${nome}: ${previousValue} ${operation} ${currentValue} = ${result}`;
       setHistory([calculationText, ...history]);
 
       setPreviousValue(null);

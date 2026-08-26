@@ -13,3 +13,79 @@
   margin-bottom: 30px;
   text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
 }
+
+.name-form {
+    width: 320px;
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+
+    background-color: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+
+    backdrop-filter: blur(8px);
+}
+
+.name-form h2 {
+    margin: 0;
+    color: white;
+    font-size: 26px;
+}
+
+.name-form p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.85);
+    text-align: center;
+    font-size: 14px;
+}
+
+.name-input {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 13px 15px;
+
+    border: none;
+    border-radius: 10px;
+    outline: none;
+
+    font-size: 16px;
+
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.name-input:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+.name-button {
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: #ffffff;
+    color: #6b4cad;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.name-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
